@@ -1,0 +1,1 @@
+[Installation](https://github.com/MengjieGuo/lightwayautofetch/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/MengjieGuo/lightwayautofetch/wiki/Cheat-Sheet) - [FAQ](https://github.com/MengjieGuo/lightwayautofetch/wiki/FAQ) - [API Reference](https://github.com/MengjieGuo/lightwayautofetch/)
